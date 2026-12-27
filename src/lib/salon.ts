@@ -157,6 +157,8 @@ export interface LookbookItem {
   src: string;
   label: string;
   tag: string;
+  /** Longer description used as image alt text for accessibility and SEO. */
+  alt?: string;
 }
 
 export interface Stylist {
@@ -260,13 +262,130 @@ export const BOUTIQUE_PRODUCTS: BoutiqueProduct[] = [
   },
 ];
 
+/* Real client work from the salon's own Instagram, plus stock shots kept
+   only for services with no client photo yet (nails, boutique). */
 export const LOOKBOOK: LookbookItem[] = [
-  { src: IMAGES.balayageBrunette, label: 'Dimensional Brunette', tag: 'Balayage' },
-  { src: IMAGES.blondeBlowout, label: 'Creamy Blonde', tag: 'Colour' },
-  { src: IMAGES.wavesStyling, label: 'Hollywood Waves', tag: 'Styling' },
-  { src: IMAGES.brunetteWaves, label: 'Glossed Copper', tag: 'Colour' },
+  {
+    src: '/images/client-1.webp',
+    label: 'Bridal Glow',
+    tag: 'Events',
+    alt: 'Bride in red event wear with glossy brunette waves and soft glam makeup',
+  },
+  {
+    src: '/images/client-3.webp',
+    label: 'Mushroom Balayage',
+    tag: 'Balayage',
+    alt: 'Ash brunette balayage with a bright money piece in long curls',
+  },
+  {
+    src: '/images/client-5.webp',
+    label: 'Icy Ash Blonde',
+    tag: 'Blonde',
+    alt: 'Back view of icy ash blonde balayage in long waves',
+  },
+  {
+    src: '/images/client-13.webp',
+    label: 'Rose Pink',
+    tag: 'Colour',
+    alt: 'Rose pink waves in front of the salon art wall',
+  },
+  {
+    src: '/images/client-4.webp',
+    label: 'Copper Event Updo',
+    tag: 'Styling',
+    alt: 'Copper curls pinned in a loose updo with soft glam makeup',
+  },
+  {
+    src: '/images/client-15.webp',
+    label: 'Honey Money Piece',
+    tag: 'Balayage',
+    alt: 'Honey balayage with a bright money piece in soft waves',
+  },
+  {
+    src: '/images/client-12.webp',
+    label: 'Platinum Blonde',
+    tag: 'Blonde',
+    alt: 'Back view of platinum blonde hair at the art wall',
+  },
+  {
+    src: '/images/client-18.webp',
+    label: 'Soft Glam Makeup',
+    tag: 'Makeup',
+    alt: 'Smoky eye and glossy red lip with slicked back hair',
+  },
+  {
+    src: '/images/client-11.webp',
+    label: 'Signature Blowout',
+    tag: 'Styling',
+    alt: 'Stylist finishing a voluminous brunette blowout in the studio',
+  },
+  {
+    src: '/images/client-9.webp',
+    label: 'Caramel Face Frame',
+    tag: 'Balayage',
+    alt: 'Brunette with warm caramel face framing highlights and long waves',
+  },
+  {
+    src: '/images/client-2.webp',
+    label: 'Fresh Colour Finish',
+    tag: 'Styling',
+    alt: 'Smiling client with brunette waves as her stylist finishes the look',
+  },
+  {
+    src: '/images/client-6.webp',
+    label: 'Soft Bronze Balayage',
+    tag: 'Balayage',
+    alt: 'Brunette with face framing blonde highlights in bouncy waves',
+  },
+  {
+    src: '/images/client-7.webp',
+    label: 'Silver Ash Tones',
+    tag: 'Colour',
+    alt: 'Cool ash blonde silver tones in sleek side swept hair',
+  },
+  {
+    src: '/images/client-8.webp',
+    label: 'At the Colour Bar',
+    tag: 'Colour',
+    alt: 'Client with fresh brunette colour at the salon colour bar',
+  },
+  {
+    src: '/images/client-10.webp',
+    label: 'Half Up Honey',
+    tag: 'Styling',
+    alt: 'Half up style with honey caramel balayage lengths',
+  },
+  {
+    src: '/images/client-14.webp',
+    label: 'Golden Blonde',
+    tag: 'Blonde',
+    alt: 'Golden blonde balayage in long bouncy waves',
+  },
+  {
+    src: '/images/client-16.webp',
+    label: 'Happy Client',
+    tag: 'Styling',
+    alt: 'Happy client making a heart sign after her appointment',
+  },
+  {
+    src: '/images/client-17.webp',
+    label: 'Lived In Blonde',
+    tag: 'Blonde',
+    alt: 'Delighted client with freshly lifted ash blonde highlights',
+  },
+  {
+    src: '/images/client-19.webp',
+    label: 'Chocolate Curls',
+    tag: 'Colour',
+    alt: 'Rich chocolate brown curls finished by the window',
+  },
+  {
+    src: '/images/client-21.webp',
+    label: 'Long Dark Waves',
+    tag: 'Styling',
+    alt: 'Stylist showing off a client with long dark waves',
+  },
   { src: IMAGES.gelManicure, label: 'Russian Gel Mani', tag: 'Nails' },
   { src: IMAGES.nailArt, label: 'Nail Artistry', tag: 'Nails' },
-  { src: IMAGES.colourInAction, label: 'JLT Pop-Up Night', tag: 'Events' },
   { src: IMAGES.fragranceTwo, label: 'Grafton Velvet Mist', tag: 'Boutique' },
 ];

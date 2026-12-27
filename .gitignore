@@ -21,3 +21,7 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# local working assets (originals stay on this machine)
+client-photos/
+_*.png

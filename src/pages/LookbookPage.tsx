@@ -22,7 +22,7 @@ export default function LookbookPage() {
                 <figure className="group relative overflow-hidden rounded-2xl border border-stoneborder bg-white">
                   <img
                     src={item.src}
-                    alt={item.label}
+                    alt={item.alt ?? item.label}
                     loading="lazy"
                     className="w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />

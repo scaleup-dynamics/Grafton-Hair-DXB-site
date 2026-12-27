@@ -26,7 +26,7 @@ export function Lookbook() {
       </div>
 
       <div className="lookbook-scroll mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-3 sm:px-6 lg:px-[max(1.5rem,calc((100vw-72rem)/2))]">
-        {LOOKBOOK.map((item) => (
+        {LOOKBOOK.slice(0, 10).map((item) => (
           <figure
             key={item.label}
             className="group relative w-64 shrink-0 snap-center overflow-hidden rounded-2xl border border-stoneborder bg-white sm:w-72"
@@ -34,7 +34,7 @@ export function Lookbook() {
             <div className="aspect-[3/4] overflow-hidden">
               <img
                 src={item.src}
-                alt={item.label}
+                alt={item.alt ?? item.label}
                 loading="lazy"
                 className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />
