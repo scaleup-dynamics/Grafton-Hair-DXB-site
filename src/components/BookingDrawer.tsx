@@ -63,16 +63,18 @@ export function BookingDrawer() {
     setSubmitState('saving');
     const dateLabel = datePills[dateIdx].label;
     try {
-      const { error } = await supabase.from('booking_requests').insert({
-        client_name: name.trim() || 'Guest',
-        client_notes: notes.trim() || null,
-        preferred_date: dateLabel,
-        preferred_time: time!,
-        stylist_preference: stylist,
-        services_summary: services.map((s) => s.name).join(', '),
-        total_aed: total,
-      });
-      if (error) throw error;
+      if (supabase) {
+        const { error } = await supabase.from('booking_requests').insert({
+          client_name: name.trim() || 'Guest',
+          client_notes: notes.trim() || null,
+          preferred_date: dateLabel,
+          preferred_time: time!,
+          stylist_preference: stylist,
+          services_summary: services.map((s) => s.name).join(', '),
+          total_aed: total,
+        });
+        if (error) throw error;
+      }
       setSubmitState('saved');
       setStage('summary');
       window.open(

@@ -97,7 +97,8 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 sm:flex-row">
           <p className="text-xs text-white/40">
-            © {new Date().getFullYear()} Grafton Hair DXB. All rights reserved.
+            © {new Date().getFullYear()} Grafton Hair DXB. All rights reserved. Made with ❤️
+            by Arbab
           </p>
           <p className="text-xs text-white/40">Open daily 11:00 AM to 9:00 PM</p>
         </div>
